@@ -1,0 +1,5 @@
+{
+  "name": "LSPU Smart Queueing System",
+  "description": "A comprehensive real-time queueing system for the LSPU Registrar featuring student kiosks, mobile monitoring, admin management, and live public displays.",
+  "requestFramePermissions": []
+}
